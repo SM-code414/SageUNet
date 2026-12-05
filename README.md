@@ -54,7 +54,7 @@ UNet3D, ResUNet3D, AttU-Net3D, SegResNet, UNETR and SwinUNETR are built in. SegF
 | `tests/` | unit tests on synthetic data: `python tests/test_all.py` |
 
 ## Citation
-Johnson SM, Anantharajan S. *SAGE-UNet: a compact boundary-aware 3D convolutional neural network for meningioma segmentation from multimodal MRI.* Frontiers in Neuroinformatics (submitted). Machine-readable: `CITATION.cff`.
+Johnson SM, Anantharajan S. *SAGE-UNet: a compact boundary-aware 3D convolutional neural network for meningioma segmentation from multimodal MRI.* Frontiers in Neuroinformatics (under-review). Machine-readable: `CITATION.cff`.
 
 ## License
 MIT (see `LICENSE`).
