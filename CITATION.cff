@@ -8,7 +8,7 @@ authors:
     given-names: "Swarna Malini"
   - family-names: "Anantharajan"
     given-names: "Shenbagarajan"
-repository-code: "https://github.com/[USER]/sage-unet"
+repository-code: "https://github.com/SM-code414/SageUNet"
 license: MIT
 preferred-citation:
   type: article
