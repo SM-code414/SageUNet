@@ -1,0 +1,9 @@
+torch>=2.1          # FlopCounterMode (MAC counting) needs >= 2.1
+monai>=1.3          # sliding-window inference; SegResNet / UNETR / SwinUNETR comparison models
+einops              # required by MONAI UNETR / SwinUNETR
+numpy
+scipy
+pandas
+nibabel
+matplotlib
+tqdm

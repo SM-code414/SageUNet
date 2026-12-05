@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "SAGE-UNet"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Johnson"
+    given-names: "Swarna Malini"
+  - family-names: "Anantharajan"
+    given-names: "Shenbagarajan"
+repository-code: "https://github.com/[USER]/sage-unet"
+license: MIT
+preferred-citation:
+  type: article
+  title: "SAGE-UNet: a compact boundary-aware 3D convolutional neural network for meningioma segmentation from multimodal MRI"
+  authors:
+    - family-names: "Johnson"
+      given-names: "Swarna Malini"
+    - family-names: "Anantharajan"
+      given-names: "Shenbagarajan"
+  journal: "Frontiers in Neuroinformatics"
+  status: submitted

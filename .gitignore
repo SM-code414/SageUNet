@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+third_party/
+nnunet_work/
+preprocessed/
+splits/
+experiments/
+*.pth
+*.pt
+*.npy
+*.npz
+*.nii
+*.nii.gz
